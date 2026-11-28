@@ -127,3 +127,13 @@ th, td {
   border-radius: 8px;
   cursor: pointer;
 }
+
+.icon {
+  width: 180px;   /* 好きな大きさに調整して */
+  height: auto;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
