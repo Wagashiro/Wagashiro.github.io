@@ -93,8 +93,9 @@ th, td {
 
 .gallery img {
   width: 100%;
-  aspect-ratio: 4 / 3;   /* 全部の画像を同じ比率の枠にする */
-  object-fit: cover;     /* 枠に合わせて、はみ出た分は切り取る */
+  aspect-ratio: 4 / 3;    /* 枠の比率はそろえる */
+  object-fit: contain;    /* 切り取らず、画像全体を枠に収める */
+  background: #f0f0f0;     /* 余った部分に出る色 */
   display: block;
 }
 
