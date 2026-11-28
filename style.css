@@ -122,8 +122,8 @@ th, td {
   background: rgba(255, 255, 255, 0.2);
   color: #fff;
   border: none;
-  font-size: 2rem;
-  padding: 0.3em 0.6em;
+  font-size: 5rem;  /* 矢印の大きさ */
+  padding: 0.5em 0.9em;  /* ボタンの余白＝押せる範囲 */
   border-radius: 8px;
   cursor: pointer;
 }
