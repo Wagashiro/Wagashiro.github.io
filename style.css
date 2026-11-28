@@ -93,7 +93,8 @@ th, td {
 
 .gallery img {
   width: 100%;
-  height: auto;
+  aspect-ratio: 4 / 3;   /* 全部の画像を同じ比率の枠にする */
+  object-fit: cover;     /* 枠に合わせて、はみ出た分は切り取る */
   display: block;
 }
 
