@@ -177,6 +177,30 @@
             </a>
             <p>作品22</p>
           </li>
+         <li>
+            <a href="ポートフォリオ用1.jfif">
+              <img src="ポートフォリオ用1.jfif" alt="作品23" loading="lazy">
+            </a>
+            <p>作品23</p>
+          </li>
+          <li>
+            <a href="ポートフォリオ用2.jfif">
+              <img src="ポートフォリオ用2.jfif" alt="作品24" loading="lazy">
+            </a>
+            <p>作品24</p>
+          </li>
+          <li>
+            <a href="ポートフォリオ用3.png">
+              <img src="ポートフォリオ用3.png" alt="作品25" loading="lazy">
+            </a>
+            <p>作品25</p>
+          </li>
+          <li>
+            <a href="ポートフォリオ用4.jfif">
+              <img src="ポートフォリオ用4.jfif" alt="作品26" loading="lazy">
+            </a>
+            <p>作品26</p>
+          </li>
         </ul>
       </ul>
 
@@ -204,5 +228,26 @@
     <h3>X(旧 Twitter)</h3>
     <a class="twitter-timeline" data-width="400" data-height="600" href="https://x.com/ichito0714?ref_src=twsrc%5Etfw">Posts by ichito0714</a> 
     <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+    <div id="lightbox">
+      <img id="lightbox-img" src="" alt="">
+    </div>
+    
+    <script>
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImg = document.getElementById('lightbox-img');
+    
+      document.querySelectorAll('.gallery a').forEach(function (link) {
+        link.addEventListener('click', function (e) {
+          e.preventDefault();
+          lightboxImg.src = link.href;
+          lightbox.classList.add('open');
+        });
+      });
+    
+      lightbox.addEventListener('click', function () {
+        lightbox.classList.remove('open');
+      });
+    </script>
   </body>
 </html>
