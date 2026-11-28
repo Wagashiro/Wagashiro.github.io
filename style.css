@@ -117,3 +117,13 @@ th, td {
   max-width: 90%;
   max-height: 90%;
 }
+
+#lightbox button {
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  border: none;
+  font-size: 2rem;
+  padding: 0.3em 0.6em;
+  border-radius: 8px;
+  cursor: pointer;
+}
