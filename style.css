@@ -75,3 +75,24 @@ th, td {
   border: solid 1px #f0f0f0;
   padding: 0.5rem;
 }
+
+/* --------------------
+        ギャラリー
+-------------------- */
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  padding: 0;
+}
+
+.gallery li:before {
+  content: none;   /* ギャラリーの中には★を出さない */
+}
+
+.gallery img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
